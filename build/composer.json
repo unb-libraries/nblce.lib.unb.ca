@@ -142,6 +142,7 @@
     "drupal/editor_advanced_link": "^2",
     "drupal/google_analytics": "^4",
     "drupal/health_check": "^3",
+    "drupal/linkit": "^7",
     "drupal/login_destination": "^2",
     "drupal/menu_entity_index": "^1",
     "drupal/metatag": "^2",
