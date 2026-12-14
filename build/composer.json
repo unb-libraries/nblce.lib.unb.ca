@@ -160,11 +160,12 @@
     "drupal/simple_sitemap": "^4",
     "drupal/slick": "^3",
     "drupal/slick_views": "^3",
+    "drupal/text_with_summary": "^1",
     "drupal/token": "^1",
     "kenwheeler/slick": "<1.8.1",
     "markgoodyear/scrollup": "dev-master",
-    "unb-libraries/saml_features": "dev-10.x-1.x",
-    "unb-libraries/composer-drupal-scaffold": "^11"
+    "unb-libraries/composer-drupal-scaffold": "^11",
+    "unb-libraries/saml_features": "dev-10.x-1.x"
   },
   "require-dev": {
     "unb-libraries/drupal-development-libraries": "^11"

@@ -8,7 +8,7 @@ dependencies:
     - node.type.author_page
   module:
     - path
-    - text
+    - text_with_summary
 id: node.author_page.default
 targetEntityType: node
 bundle: author_page

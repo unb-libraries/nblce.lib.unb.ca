@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.author_page.field_sort_name
     - node.type.author_page
   module:
-    - text
+    - text_with_summary
     - user
 id: node.author_page.teaser
 targetEntityType: node
