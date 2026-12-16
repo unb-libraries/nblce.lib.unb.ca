@@ -9,4 +9,5 @@ global-styling:
   js:
     dist/js/search.js: {}
   dependencies:
+    - core/drupal
     - core/jquery
