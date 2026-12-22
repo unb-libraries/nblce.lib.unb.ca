@@ -89,7 +89,6 @@ function nblce_core_page_attachments(array &$attachments) {
  */
 function nblce_core_library_info_alter(array &$libraries, string $extension): void {
   $missing_dll_dependency = [
-    'editor_advanced_link' => ['ckeditor5'],
     'linkit' => ['ckeditor5'],
   ];
   foreach ($missing_dll_dependency[$extension] ?? [] as $name) {
